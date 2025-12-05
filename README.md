@@ -1,57 +1,39 @@
-# 👋 Hi, I’m **Mkhitar**
-**Android Developer**
+## 👋 Hi, I’m Mkhitar
 
-I build Android applications with a focus on clean code, solid architecture, and smooth user experience.
-
----
-
-## 🛠 Skills Overview
-
-### **Core Development**
-- Kotlin  
-- Java  
-- Android SDK  
-- Jetpack Libraries  
-
-### **UI Development**
-- Jetpack Compose  
-- Material Design  
-- XML layouts  
-- Responsive UI  
-
-### **Architecture**
-- MVVM, MVI
-- Clean Architecture  
-- Modularization  
-- Dependency Injection  
-
-### **Networking & Data**
-- Retrofit / OkHttp  
-- Room  
-- DataStore  
-- REST APIs  
-
-### **Concurrency**
-- Coroutines  
-- Flow
-- Rx
-- Lifecycle-aware components  
-
-### **Tools & Platforms**
-- Android Studio  
-- Git / GitHub  
-- Firebase  
-- CI/CD basics  
+I’m an **Android Developer** and **UAV Robotics Engineer** who loves building technology that actually *moves* — whether it’s apps in people’s hands or autonomous systems in the air.
 
 ---
 
-## 📱 What I Work On
-- Building Android apps  
-- Improving performance and code structure  
-- Learning advanced Android concepts  
+## 📱 Android Development  
+I design and build clean, scalable Android applications with a focus on:
+
+- Jetpack Compose & modern Android architecture  
+- Performance and memory optimization  
+- Smooth, intuitive UI/UX  
+- Writing maintainable, testable code  
+- Turning complex problems into simple, elegant solutions  
 
 ---
 
-## 📬 Contact
-- Email: hmxo14@gmail.com
-- LinkedIn: [Tap to see](https://www.linkedin.com/in/mkhitar-hakobyan-55017b208/)
+## 🚁 UAV & Robotics Engineering  
+On the robotics side, I work on intelligent UAV systems, including:
+
+- Flight-control logic & embedded software  
+- Navigation, sensors, and real-time data processing  
+- Autonomous mission-planning tools  
+- Hardware/software integration and system reliability  
+
+---
+
+## 🔧 What Drives Me  
+I’m obsessed with understanding how systems work — from low-level internals to high-level architecture.  
+I love exploring new tools, building my own when needed, and pushing technology beyond its obvious limits.
+
+Whether it’s crafting smooth mobile experiences or engineering autonomous systems, I aim to build things that feel **smart, fast, and purposefully designed**.
+
+---
+
+## 🤝 Let’s Connect  
+If you're into Android, robotics, or combining both worlds, I’m always open to collaborate or chat about engineering problems.
+
+You can find me on **[Linkedin](https://www.linkedin.com/in/mkhitar-hakobyan-55017b208/)**.
